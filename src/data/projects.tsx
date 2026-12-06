@@ -212,7 +212,7 @@ const projects: Project[] = [
     id: "whatsapp-ai-agents",
     category: "AI Agent Landing",
     title: "WhatsApp AI Agents Showcase",
-    src: "/assets/projects-screenshots/whatsapp-ai-agents/hero-animation.gif?v=2",
+    src: "/assets/projects-screenshots/whatsapp-ai-agents/hero-animation.gif?v=3",
     screenshots: ["hero-animation.gif", "hero.png", "dual-demo.png"],
     skills: {
       frontend: [
@@ -238,7 +238,7 @@ const projects: Project[] = [
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
             images={[
-              `${BASE_PATH}/whatsapp-ai-agents/hero-animation.gif?v=2`,
+              `${BASE_PATH}/whatsapp-ai-agents/hero-animation.gif?v=3`,
               `${BASE_PATH}/whatsapp-ai-agents/hero.png`,
               `${BASE_PATH}/whatsapp-ai-agents/dual-demo.png`,
             ]}

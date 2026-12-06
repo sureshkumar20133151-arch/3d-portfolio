@@ -209,10 +209,56 @@ export type Project = {
 
 const projects: Project[] = [
   {
+    id: "whatsapp-ai-agents",
+    category: "AI Agent Landing",
+    title: "WhatsApp AI Agents Showcase",
+    src: "/assets/projects-screenshots/whatsapp-ai-agents/hero-animation.gif?v=1",
+    screenshots: ["hero-animation.gif", "hero.png", "dual-demo.png"],
+    skills: {
+      frontend: [
+        PROJECT_SKILLS.js,
+      ],
+      backend: [
+        PROJECT_SKILLS.whatsapp,
+        PROJECT_SKILLS.tamil,
+        PROJECT_SKILLS.sheets,
+      ],
+    },
+    live: "https://whatsapp-agents-showcase.vercel.app",
+    github: "https://github.com/sureshkumar20133151-arch/n8n",
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono text-2xl text-center">
+            Run Your Business from WhatsApp
+          </TypographyP>
+          <TypographyP className="font-mono ">
+            An interactive landing page showcasing dual-side WhatsApp AI agents for both Internal Operations (Owner &amp; Team) and External Customers (Buyers &amp; Leads) across construction, MEP, restaurant, and wholesale businesses. Test Tamil, Tanglish, and English workflows with live chat replay and QR pairing.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          <SlideShow
+            images={[
+              `${BASE_PATH}/whatsapp-ai-agents/hero-animation.gif?v=1`,
+              `${BASE_PATH}/whatsapp-ai-agents/hero.png`,
+              `${BASE_PATH}/whatsapp-ai-agents/dual-demo.png`,
+            ]}
+          />
+          <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
+          <ul className="list-disc ml-6 font-mono mb-2">
+            <li>Dual-pane live WhatsApp simulator showing Internal Operations (Tally, Site Accounts, Kitchen) alongside External Customer chats.</li>
+            <li>4 interactive industry demos: ABC Builders, Arasan Electrical &amp; Plumbing, Royal Spice Kitchen, and Metro Wholesale Oils.</li>
+            <li>Native Tamil, Tanglish, and English AI responses with instant Replay Both controls.</li>
+            <li>Live WhatsApp QR pairing and Try Live Demo integration for testing directly on your phone.</li>
+          </ul>
+        </div>
+      );
+    },
+  },
+  {
     id: "pc-factory",
     category: "E-commerce Landing",
     title: "PC Factory Configurator",
-    src: "/assets/projects-screenshots/pc-factory/hero-animation.gif?v=2",
+    src: "/assets/projects-screenshots/pc-factory/hero-animation.gif?v=3",
     screenshots: ["hero-animation.gif", "configurator.png"],
     skills: {
       frontend: [
@@ -237,7 +283,7 @@ const projects: Project[] = [
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
             images={[
-              `${BASE_PATH}/pc-factory/hero-animation.gif?v=2`,
+              `${BASE_PATH}/pc-factory/hero-animation.gif?v=3`,
               `${BASE_PATH}/pc-factory/configurator.png`,
             ]}
           />
@@ -255,7 +301,7 @@ const projects: Project[] = [
     id: "abc-builders",
     category: "Business Landing",
     title: "ABC Builders Madurai",
-    src: "/assets/projects-screenshots/abc-builders/hero-animation.gif?v=7",
+    src: "/assets/projects-screenshots/abc-builders/hero-animation.gif?v=9",
     screenshots: ["hero-animation.gif", "project_villa.png", "project_apartment.png", "project_office.png"],
     skills: {
       frontend: [
@@ -280,7 +326,7 @@ const projects: Project[] = [
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
             images={[
-              `${BASE_PATH}/abc-builders/hero-animation.gif?v=7`,
+              `${BASE_PATH}/abc-builders/hero-animation.gif?v=9`,
               `${BASE_PATH}/abc-builders/project_villa.png`,
               `${BASE_PATH}/abc-builders/project_apartment.png`,
               `${BASE_PATH}/abc-builders/project_office.png`,

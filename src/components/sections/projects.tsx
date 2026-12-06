@@ -31,6 +31,7 @@ const categories = [
 ];
 
 const getProjectDesc = (id: string) => {
+  if (id === "whatsapp-ai-agents") return "Interactive dual-side WhatsApp AI agent landing page showcasing Internal Operations and External Customer automation across 4 businesses with Tamil/Tanglish/English live demos and QR pairing.";
   if (id === "pc-factory") return "Custom PC builder with live pricing, EMI calculator, and WhatsApp CTA. Built for a Chennai computer shop to get online orders.";
   if (id === "abc-builders") return "A premium business website for a construction firm in Madurai, featuring real-time project showcases, interactive design services, and direct WhatsApp consultations.";
   if (id === "mozhi-boutique") return "A customized e-commerce storefront for Mozhi Boutique, a Tamil Nadu ethnic fashion brand. Features an Amazon-style vertical product gallery with hover zoom, slide-out cart drawer, and live WhatsApp order integration.";
@@ -40,6 +41,7 @@ const getProjectDesc = (id: string) => {
 };
 
 const getProjectMeta = (id: string) => {
+  if (id === "whatsapp-ai-agents") return { val: 14999, yr: 2026 };
   if (id === "pc-factory") return { val: 9999, yr: 2025 };
   if (id === "abc-builders") return { val: 18999, yr: 2025 };
   if (id === "mozhi-boutique") return { val: 9999, yr: 2025 };
